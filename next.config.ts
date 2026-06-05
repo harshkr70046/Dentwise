@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
     ],
     unoptimized: true,
   },
+  unoptimized:true
 };
 
 export default nextConfig;
